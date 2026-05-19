@@ -2,4 +2,3 @@ venv/
 *.jpg
 __pycache__/
 *.pyc
-*.npy
